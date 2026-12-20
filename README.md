@@ -296,5 +296,3 @@ Use of this software is subject to the GPL-3 license.
 This fork includes an optional **VLESS (Xray)** profile backed by a bundled Xray-core Extra Core runtime. The Windows and Linux packages currently bundle **Xray-core v26.10.31**. The application verifies the bundled executable with `xray version` before starting an Xray profile and requires **>= 26.10.31**.
 
 The Xray profile uses the existing NekoBox VLESS editor and supports TCP, XHTTP, WebSocket, gRPC and HTTPUpgrade transports, including the raw XHTTP `extra` JSON from VLESS share links and REALITY parameters including `pbk`, `sid`, and `spx`.
-
-Experimental Windows compatibility changes and build status: [README_WINDOWS10_RU.md](README_WINDOWS10_RU.md).
