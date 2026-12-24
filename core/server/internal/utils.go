@@ -87,7 +87,7 @@ func SetSystemProxy(ctx context.Context, serverAddr string, serverPort uint16, s
 	SystemProxySupportSOCKS = supportSOCKS
 
 	addr := metadata.ParseSocksaddrHostPort(serverAddr, serverPort)
-	proxy, err := settings.NewSystemProxy(ctx, addr, supportSOCKS, nil)
+	proxy, err := settings.NewSystemProxy(ctx, addr, supportSOCKS, systemProxyBypass())
 	if err != nil {
 		return fmt.Errorf("create system proxy: %w", err)
 	}
